@@ -66,12 +66,7 @@ results/         Metrics and figures
 docs/            Detailed report (French)
 ```
 
-## My contribution (Auguste Calmanovic-Plescoff)
+## Authors
 
-- **Depth-profile extraction**: vertical and rotated profile sampling on the depth map.
-- **Stratified evaluation**: MAE broken down by difficulty and by step-count category,
-  plus the analysis plots.
-- Documentation and the written report.
-
-Co-author: [Yassine Fekih](https://github.com/yassinefkh). He built the core
-preprocessing → PCA pipeline and the earlier Hough-transform experiments.
+- Auguste Calmanovic-Plescoff
+- [Yassine Fekih](https://github.com/yassinefkh)
